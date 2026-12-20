@@ -1,125 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anotherbyte - Разработка ПО, нейросетей и чат-ботов</title>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'IBM Plex Mono', monospace;
-      background: #f5f5f5;
-      color: #333;
-    }
-    header {
-      display: flex;
-      align-items: center;
-      padding: 20px;
-      background-color: #ffffff;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-    header h1 {
-      font-size: 2rem;
-      color: #222;
-    }
-    .hero-image {
-      width: 100%;
-      display: block;
-    }
-    section.hero {
-      text-align: center;
-      padding: 100px 20px;
-      background: #e0e0e0;
-    }
-    section.hero h2 {
-      font-size: 3rem;
-      margin-bottom: 20px;
-      color: #222;
-    }
-    section.hero p {
-      font-size: 1.2rem;
-      max-width: 700px;
-      margin: 0 auto;
-      color: #555;
-    }
-    section.services {
-      padding: 60px 20px;
-      background: #f9f9f9;
-    }
-    section.services h3 {
-      text-align: center;
-      font-size: 2rem;
-      margin-bottom: 40px;
-      color: #222;
-    }
-    .service-list {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 30px;
-    }
-    .service {
-      background: #ffffff;
-      padding: 20px;
-      border-radius: 10px;
-      width: 300px;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-      transition: transform 0.3s;
-    }
-    .service:hover {
-      transform: translateY(-10px);
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #ffffff;
-      font-size: 0.9rem;
-      color: #999;
-    }
-    a {
-      color: #555;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anotherbyte — студия разработки ПО, ИИ-систем и чат-ботов. Разбираем сложные процессы и превращаем их в рабочие инструменты.">
+  <meta name="theme-color" content="#11120f">
+  <title>Anotherbyte — за пределами интерфейса</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Anotherbyte, на главную"><span class="mark" aria-hidden="true"></span>ANOTHERBYTE</a>
+    <nav aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#approach">Подход</a>
+    </nav>
+    <a class="header-contact" href="#contact">Связаться <span class="arrow" aria-hidden="true"></span></a>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="veil.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <div class="code-rain" aria-hidden="true">
+        <span>0110100100110101011010</span><span>10100101011001010101</span>
+        <span>0010101100101100100110</span><span>11010010101010110110</span>
+      </div>
+      <div class="hero-inner frame">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Студия разработки</p>
+        <h1 id="hero-title">За пределами<br><em>интерфейса.</em></h1>
+        <p class="hero-copy">Разрабатываем ПО, ИИ-системы и чат-ботов. Находим логику за привычным интерфейсом и превращаем её в рабочие инструменты.</p>
+        <a class="button primary" href="https://t.me/kokoroche">Обсудить проект <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <a class="hero-scroll" href="#services" aria-label="Перейти к услугам">↓</a>
+    </section>
 
-<header>
-  <h1>Anotherbyte</h1>
-</header>
+    <section class="services section-pad" id="services" aria-labelledby="services-title">
+      <div class="frame">
+        <div class="section-header">
+          <p class="eyebrow">Услуги</p>
+          <h2 id="services-title">Что мы создаём</h2>
+        </div>
+        <div class="service-list">
+          <article class="service">
+            <span class="service-icon" aria-hidden="true">⌘</span>
+            <h3>Разработка ПО</h3>
+            <p>Веб-сервисы, внутренние инструменты и интеграции под процессы твоей команды.</p>
+          </article>
+          <article class="service">
+            <span class="service-icon" aria-hidden="true">✳</span>
+            <h3>Нейросети и ИИ</h3>
+            <p>Поиск по документам, обработка данных и ИИ-помощники для задач, которые отнимают время.</p>
+          </article>
+          <article class="service">
+            <span class="service-icon" aria-hidden="true">↳</span>
+            <h3>Чат-боты</h3>
+            <p>Боты для поддержки, заявок и внутренних задач. Подключаем их к сервисам, которыми ты уже пользуешься.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<img src="ablogo.png" alt="Anotherbyte Banner" class="hero-image">
+    <section class="approach section-pad" id="approach" aria-labelledby="approach-title">
+      <div class="frame approach-grid">
+        <div class="approach-copy">
+          <p class="eyebrow">Подход</p>
+          <h2 id="approach-title">Знание —<br><em>под поверхностью.</em></h2>
+          <p>Гностический образ покрова и цифровой дождь «Матрицы» говорят об одном: за видимым есть скрытый порядок. В работе мы ищем его в реальных процессах: смотрим, как движутся данные, где теряется время и что можно упростить.</p>
+        </div>
+        <figure class="matrix-art">
+          <img src="ablogo.png" alt="Логотип Anotherbyte на фоне зелёного цифрового дождя" width="2048" height="1024" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
 
-<section class="hero">
-  <h2>Будущее начинается здесь</h2>
-  <p>Anotherbyte разрабатывает передовые программные решения, нейросети и интеллектуальные чат-боты для вашего бизнеса.</p>
-</section>
-
-<section class="services">
-  <h3>Наши услуги</h3>
-  <div class="service-list">
-    <div class="service">
-      <h4>Разработка ПО</h4>
-      <p>Создание надёжных и масштабируемых программных решений для различных отраслей.</p>
-    </div>
-    <div class="service">
-      <h4>Нейросети и ИИ</h4>
-      <p>Проектирование и внедрение нейронных сетей для оптимизации процессов и анализа данных.</p>
-    </div>
-    <div class="service">
-      <h4>Чат-боты</h4>
-      <p>Разработка интеллектуальных чат-ботов для поддержки клиентов и автоматизации коммуникаций.</p>
-    </div>
-  </div>
-</section>
-
-<footer>
-  &copy; 2025 Anotherbyte. Все права защищены. | <a href="#">Политика конфиденциальности</a>
-</footer>
-
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="frame contact-inner">
+        <div>
+          <p class="eyebrow">Контакт</p>
+          <h2 id="contact-title">Обсудим<br><em>твою задачу?</em></h2>
+        </div>
+        <a class="button dark" href="https://t.me/kokoroche">Написать в Telegram <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="wordmark" href="#top" aria-label="Anotherbyte, наверх"><span class="mark" aria-hidden="true"></span>ANOTHERBYTE</a>
+    <a href="https://t.me/kokoroche">@kokoroche <span class="arrow" aria-hidden="true"></span></a>
+  </footer>
 </body>
 </html>
