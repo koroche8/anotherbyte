@@ -324,7 +324,7 @@ h2 { font-size: clamp(2.25rem, 5.1vw, 5.2rem); }
 @media (max-width: 760px) {
   .hero { --scene: clamp(22rem, 85vw, 30rem); min-height: 0; }
   .hero-image, .hero::after, .code-rain { height: var(--scene); }
-  .hero-image { object-position: 89% center; }
+  .hero-image { object-position: 83% center; }
   .hero::after { background: linear-gradient(transparent 53%, var(--ink)); }
   .hero-inner { padding-block: calc(var(--scene) - 3rem) 4rem; }
   .hero-copy { max-width: 33rem; }
